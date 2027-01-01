@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Skill Gap Analyzer</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+            text-align: center;
+        }
+
+        nav {
+            background: #172554;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero {
+            padding: 100px 20px;
+        }
+
+        h1 {
+            font-size: 42px;
+            color: #172554;
+        }
+
+        p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        a {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            padding: 14px 25px;
+            text-decoration: none;
+            border-radius: 8px;
+            margin: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>AI Skill Gap Analyzer</h2>
+    </nav>
+
+    <section class="hero">
+
+        <h1>Discover Your Skill Gaps</h1>
+
+        <p>
+            Analyze your skills, identify missing skills
+            and discover the right learning path for your career.
+        </p>
+
+        <a href="{% url 'register' %}">Get Started</a>
+
+        <a href="{% url 'login' %}">Login</a>
+
+    </section>
+
+</body>
+</html>
